@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Brother! 🎉</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Confetti Animation -->
+    <div id="confetti-container"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎂 Birthday Surprise</div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tribute" class="nav-link">Tribute</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#special" class="nav-link">Special Message</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage Section -->
+    <section id="home" class="homepage">
+        <div class="balloons">
+            <div class="balloon balloon1">🎈</div>
+            <div class="balloon balloon2">🎈</div>
+            <div class="balloon balloon3">🎈</div>
+            <div class="balloon balloon4">🎈</div>
+            <div class="balloon balloon5">🎈</div>
+            <div class="balloon balloon6">🎈</div>
+        </div>
+        
+        <div class="home-content">
+            <h1 class="birthday-title">
+                <span class="title-line">Happy Birthday</span>
+                <span class="title-line highlight">Rinku Bhai!</span>
+            </h1>
+            
+            <p class="birthday-subtitle">Another year of amazing memories together! 🎉</p>
+            
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('tribute')">
+                    <i class="fas fa-gift"></i> See the Tribute
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('special')">
+                    <i class="fas fa-heart"></i> Special Message
+                </button>
+            </div>
+            
+            
+        </div>
+        
+        <div class="floating-elements">
+            <div class="floating-heart">❤️</div>
+            <div class="floating-star">⭐</div>
+            <div class="floating-cake">🎂</div>
+        </div>
+    </section>
+
+    <!-- Tribute Section -->
+    <section id="tribute" class="tribute-section">
+        <div class="container">
+            <div class="tribute-card">
+                <h2 class="tribute-title">🎉 Happy Birthday! 🎂</h2>
+                <div class="tribute-avatar">
+                    <img src="asset/aimg1.jpg" alt="Birthday Photo">
+                </div>
+                <div class="tribute-text">
+                    <p>Wishing you a day filled with <strong>love</strong>, <strong>laughter</strong>, and endless <strong>joy</strong>! 🥳</p>
+                    <p>You are amazing, and the world is better with you in it! 🌟</p>
+                    <p>Enjoy your day to the fullest. Keep shining and smiling! 😊</p>
+                    <p class="tribute-note">This song is dedicated to you, dear... 💖</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Message Section -->
+    <section id="special" class="special-section">
+        <div class="container">
+            <h2 class="section-title">A Special Message for You</h2>
+            
+            <div class="message-card">
+                <div class="message-content">
+                    <div class="message-header">
+                        <h3>Dear Rinku Bhai,</h3>
+                        <div class="message-date">Today, Your Special Day</div>
+                    </div>
+                    
+                    <div class="message-body">
+                        <p>On this wonderful day, I want to take a moment to tell you how much you mean to me. You're not just my brother, you're my best friend, my confidant, and someone I can always count on.</p>
+                        
+                        <p>Through all the ups and downs, the laughter and the tears, you've been there. Your support, your jokes, and your love have made my life so much richer. I'm grateful for every memory we've created together.</p>
+                        
+                        <p>As you celebrate another year of life, I hope this new chapter brings you endless joy, success, and all the happiness you deserve. May all your dreams come true, and may we continue to make amazing memories together!</p>
+                        
+                        <p class="message-signature">With all my love,<br>Your Sibling ❤️</p>
+                    </div>
+                </div>
+                
+                <div class="surprise-section">
+                    <button class="surprise-btn" onclick="showSurprise()">
+                        <i class="fas fa-gift"></i>
+                        Click for a Surprise!
+                    </button>
+                    <div class="surprise-content" id="surprise-content" style="display: none;">
+                        <div class="surprise-message">
+                            <h4>🎉 Surprise! 🎉</h4>
+                            <p>You're the best brother anyone could ask for! Here's to many more years of adventures together!</p>
+                            <div class="surprise-gif">🎊🎈🎂🎁</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Audio Element -->
+    <audio id="background-music" loop autoplay preload="auto" playsinline>
+        <source src="./asset/Song/Mera Bhai Mera Saathi Rinku bhai.mp3" type="audio/mpeg">
+        <!-- Fallback: You can replace this with your own audio file -->
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
